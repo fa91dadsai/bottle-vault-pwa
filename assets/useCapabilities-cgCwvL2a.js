@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime-aKtaBQYM.js";import{jn as t}from"./vendor-icons-BaAd0jzu.js";import{t as n}from"./VaultAuthContextInstance-CjvPNsHl.js";import{i as r}from"./capabilities-CuUIzSty.js";var i=e(t(),1);function a(){return(0,i.useContext)(n)?.capabilities??r}export{a as t};

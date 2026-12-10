@@ -1,0 +1,1 @@
+import{t as e}from"./vendor-react-x5M73byw.js";var t=e();function n(){return(0,t.jsxs)(`small`,{className:`app-version`,children:[`Version `,`2.0.2`]})}export{n as t};

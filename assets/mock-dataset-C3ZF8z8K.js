@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-aKtaBQYM.js";var t=e({realBottles:()=>n,realCustomers:()=>r,realHistory:()=>i,realInventory:()=>a}),n=[],r=[],i=[],a=[];export{t};

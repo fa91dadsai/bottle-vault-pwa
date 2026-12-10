@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime-aKtaBQYM.js";import{jn as t}from"./vendor-icons-BaAd0jzu.js";var n=e(t(),1);function r(e=400){let t=(0,n.useRef)(null);t.current??=performance.now();let r=(0,n.useCallback)(n=>n&&n.detail===0?!0:performance.now()-(t.current??0)>=e,[e]);return{isReady:r,guard:(0,n.useCallback)(e=>t=>{r(t)&&e(t)},[r])}}export{r as t};

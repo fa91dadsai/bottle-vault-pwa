@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime-aKtaBQYM.js";import{jn as t}from"./vendor-icons-BaAd0jzu.js";import{t as n}from"./VaultAuthContextInstance-CjvPNsHl.js";var r=e(t(),1);function i(){let e=(0,r.useContext)(n);if(!e)throw Error(`useVaultAuth must be used within a VaultAuthProvider`);return e}export{i as t};
